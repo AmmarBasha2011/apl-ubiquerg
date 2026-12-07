@@ -1,0 +1,20 @@
+{
+  "name": "ubiquerg",
+  "package": "ubiquerg",
+  "version": "1.0.0",
+  "title": "مكتبة ubiquerg — مكتبة ubiquerg للغة APL للغة APL",
+  "description": "مكتبة ubiquerg للغة APL. كلمات عربية للغة APL تلف حزمة ubiquerg.",
+  "entry": "ubiquerg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ubiquerg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ubiquerg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ubiquerg"
+}
