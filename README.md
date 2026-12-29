@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة ubiquerg للغة APL
 
 مكتبة ubiquerg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ubiquerg`.
